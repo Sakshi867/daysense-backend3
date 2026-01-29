@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+python-jose[cryptography]
+pydantic
+pydantic-settings
+firebase-admin
+pytest
+pytest-asyncio
+python-multipart
